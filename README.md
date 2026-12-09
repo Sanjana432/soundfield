@@ -24,3 +24,5 @@ python app.py analyze measurement.csv --rate 8000 --cutoff 700 --taps 63
 ## Method
 
 A Hamming-windowed sinc kernel provides a finite impulse response and is normalized to preserve DC. Centered convolution aligns the output with the reference. RMSE and SNR use the same interior samples before and after filtering, excluding both zero-padded edges. Spectral plots use a Hann window and show the peak magnitude per displayed bin. The sample is deterministic for a given seed. The pipeline is offline and assumes a time-aligned reference.
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
